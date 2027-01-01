@@ -1,0 +1,27 @@
+@import "tailwindcss";
+@theme{
+    --font-sans: 'Inter', sans-serif;
+  --color-gruvbox-light-bg: #fbf1c7;
+  --color-gruvbox-light-bg-soft: #f2e5bc;
+  --color-gruvbox-light-bg-hard: #f9f5d7;
+  --color-gruvbox-light-fg: #3c3836;
+  --color-gruvbox-light-fg-muted: #7c6f64;
+  --color-gruvbox-light-border: #d5c4a1;
+  --color-gruvbox-light-yellow: #d79921;
+  --color-gruvbox-light-orange: #d65d0e;
+  --color-gruvbox-light-green: #98971a;
+  --color-gruvbox-light-aqua: #689d6a;
+  --color-gruvbox-light-blue: #458588;
+     --color-gruvbox-bg: #282828;
+  --color-gruvbox-bg-soft: #32302f;
+  --color-gruvbox-bg-hard: #1d2021;
+  --color-gruvbox-fg: #ebdbb2;
+  --color-gruvbox-fg-muted: #a89984;
+  --color-gruvbox-border: #504945;
+  --color-gruvbox-yellow: #fabd2f;
+  --color-gruvbox-orange: #fe8019;
+  --color-gruvbox-green: #b8bb26;
+  --color-gruvbox-aqua: #8ec07c;
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
