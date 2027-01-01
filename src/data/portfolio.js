@@ -1,7 +1,7 @@
 export default[
     {
         title: "Tution Analysis and Management System",
-        imgUrl: "/assets/tams.png",
+        imgUrl: "assets/tams.png",
         stack: ["Python", "PyQt6", "Whatsapp API", "SQLite"],
         link:"https://github.com/ChitranshSingh-ind/TAMS",
         description: "A python PyQt6 desktop app for tution teachers to manage their finances and student results along with whatsapp integration",
@@ -16,7 +16,7 @@ export default[
     },
     {
         title:"Inundation",
-        imgUrl: "/assets/inundation.png",
+        imgUrl: "assets/inundation.png",
         stack: ["Next.js", "TypeScript","TailwindCSS", "PostgresSQL", "Prisma","Google Gemini", "Google OAuth"],
         link:"https://github.com/ChitranshSingh-ind/inundation",
         description:"A web app made using node.js for students to turn a flood of exam papers into a channeled stream of knowledge by productively using ai to predict the next question paper and make the overall study better",
