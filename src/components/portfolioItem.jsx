@@ -1,6 +1,7 @@
 import React from "react";
-function PortfolioItem({ title, imgUrl, stack }) {
-    return (<div className="border-2 border-gruvbox-light-border bg-gruvbox-light-bg-soft hover:border-gruvbox-light-orange dark:border-gruvbox-border dark:bg-gruvbox-bg-soft dark:hover:border-gruvbox-yellow rounded-md overflow-hidden"><img 
+function PortfolioItem({ title, imgUrl, stack , link}) {
+    return (<a href={link} target="_blank" rel="noopener noreferrer">
+        <div className="border-2 border-gruvbox-light-border bg-gruvbox-light-bg-soft hover:border-gruvbox-light-orange dark:border-gruvbox-border dark:bg-gruvbox-bg-soft dark:hover:border-gruvbox-yellow rounded-md overflow-hidden"><img 
     src={imgUrl} 
     alt="portfolio"
     className="flex w-full h-36 md:h-48 object-cover
@@ -16,6 +17,7 @@ function PortfolioItem({ title, imgUrl, stack }) {
             ))}
         </p>
     </div>
-    </div>)
+    </div>
+    </a>)
 }
 export default PortfolioItem;
